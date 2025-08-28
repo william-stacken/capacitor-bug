@@ -3,5 +3,7 @@
 ```
 cd spm-demo
 
+npm install
+
 npm run bug
 ```
